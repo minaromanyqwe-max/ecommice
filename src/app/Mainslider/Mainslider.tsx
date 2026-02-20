@@ -10,16 +10,16 @@ import MySlider from '../myslider/MySlide';
 export default function Mainslider() {
   return (
     <div className='container w-[80%] mx-auto'>
-<div className='flex'>
-          <div className='w-3/4'>
-<MySlider imgslider={[img.src, img2.src, img3.src, img4.src]} />
-      </div>
-            <div className='w-1/4'>
-<Image src={img5} className='h-[150px] object-cover' alt="Image 5" />
-<Image src={img6} className='h-[150px] object-cover' alt="Image 6" />
-      </div>
+      <div className='flex gap-2 my-8'>
+        <div className='w-3/4'>
+          <MySlider imgslider={[img.src, img2.src, img3.src, img4.src]} />
+        </div>
+        <div className='w-1/4 flex flex-col gap-2'>
+          <Image src={img5} className='h-[146px] w-full object-cover rounded-lg' alt="Image 5" />
+          <Image src={img6} className='h-[146px] w-full object-cover rounded-lg' alt="Image 6" />
+        </div>
 
-</div>
+      </div>
     </div>
   )
 }
